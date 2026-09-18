@@ -11,7 +11,7 @@ We've collated a list of all the events in Australia that might be of interest t
 | [Programmable Sydney 2026](https://www.programmable.tech/) | Sydney | 19-Mar-2026 | | | 2-Dec-2025 | Various |
 | [NDC Sydney 2026](https://ndcsydney.com/) | Sydney | 22-Apr-2026 | 24-Apr-2026 | | 6-Dec-2025 | Various |
 | [AI Engineer Melbourne](https://webdirections.org/ai-engineer/index.php) | Melbourne | 3-Jun-2026 | 4-Jun-2026 | | 28-Feb-2026 | Various |
-
+| [Community Over Code Sydney 2026](https://communityovercode.apache.org/events/sydney-2026/) | Sydney | 18-Nov-2026 | 19-Nov-2026 | | 14-Aug-2026 | Open Source |
 ## Prior Years
 
 - [2025 Events](Past%20Events/2025.md)
